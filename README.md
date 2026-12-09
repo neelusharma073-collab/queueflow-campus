@@ -94,3 +94,4 @@ SUPABASE_SERVICE_ROLE_KEY=your-service-role-key node scripts/verify-scenarios.mj
    - `VITE_SUPABASE_ANON_KEY`
 5. Click **Deploy**.
 6. In Supabase Dashboard → **Authentication → URL Configuration**, add your Vercel deployment URL (e.g., `https://queueflow-campus.vercel.app`) to **Site URL** and **Redirect URLs**.
+
